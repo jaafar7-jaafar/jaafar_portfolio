@@ -27,12 +27,15 @@ export default function EntryExperience() {
   const profile = portfolio?.profile;
   return <>
     <div ref={content} tabIndex={-1} className={`entry-content ${open ? 'entry-waiting' : 'entry-ready'}`} inert={open ? '' : undefined} aria-hidden={open ? 'true' : undefined}>
-      <App onContentLoaded={setPortfolio}/>
+      <App onContentLoaded={setPortfolio} entered={!open}/>
     </div>
     {open && <div className={`entry-splash ${leaving ? 'entry-leaving' : ''}`} data-testid="entry-splash">
       <div className="splash-card">
-        <PortraitImage key={profile?.photo || 'default'} src={`${base}${profile?.photo || '/assets/jaafar.jpeg'}`} alt={`Portrait of ${profile?.name || 'Jaafar Jaafar'}`} className="splash-avatar" priority/>
-        <div className="splash-wordmark">jaafar<span>.dev</span></div>
+        <div className="splash-portrait">
+          <svg className="splash-ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" pathLength="1"/></svg>
+          <PortraitImage key={profile?.photo || 'default'} src={`${base}${profile?.photo || '/assets/jaafar.jpeg'}`} alt={`Portrait of ${profile?.name || 'Jaafar Jaafar'}`} className="splash-avatar" priority/>
+        </div>
+        <div className="splash-wordmark" aria-hidden="true">{'jaafar'.split('').map((c, i) => <i key={i} style={{ '--i': i }}>{c}</i>)}<span>{'.dev'.split('').map((c, i) => <i key={i} style={{ '--i': i + 6 }}>{c}</i>)}</span></div>
         <p className="splash-name">{profile?.name || 'Jaafar Jaafar'}, {profile?.role || 'Full Stack Engineer'}</p>
         <div className="splash-line" aria-hidden="true"><span/></div>
         <span className="sr-only" role="status">Welcome to jaafar.dev. Opening the portfolio.</span>

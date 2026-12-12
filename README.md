@@ -27,7 +27,7 @@ Social preview tags in `public/index.html` point to `https://jaafar.dev`. If the
 All text lives in `public/data/portfolio.json`, which React loads at runtime. On a deployed site you can replace `data/portfolio.json` without rebuilding.
 
 - `profile`, `contact`, `skills`, `experience`, `education`: the home page and the digital CV share these.
-- `products`: the two featured products (AURION POS and Kinora), each with `facts`, `highlights`, `tags` and `shots`. A shot has `src`, `w`, `h`, `title`, `caption`, and `phone: true` for a phone-shaped screen. `shotsNote` is the small line under the gallery. Kinora's `credit` is the anatomy licence line.
+- `products`: the two featured products, in page order (Kinora, then AURION POS), each with `facts`, `highlights`, `tags` and `shots`. A shot has `src`, `w`, `h`, `title`, `caption`, and `phone: true` for a phone-shaped screen. `shotsNote` is the small line under the gallery. Kinora's `credit` is the anatomy licence line.
 - `projects`: the list of client and earlier work. Each needs a unique `id`, `title`, `category`, `summary`, `description` and `tags`; `url`, `github` and `highlights` are optional. `npm run check` validates this file.
 
 Product screens are WebP files in `public/assets/work/`. The AURION POS screens were captured from the running app with sample products; the Kinora screens come from its automated browser test runs, cropped to remove development overlays.
@@ -41,7 +41,11 @@ The anatomy figures in the Kinora section are adapted from BodyParts3D, © The D
 - `src/DigitalCV.js`: the CV page at `/#cv`, with direct links, refresh and back navigation.
 - `src/EntryExperience.js`: the 2.5-second intro on each full page load, with "Skip intro". Change `SPLASH_DURATION` to adjust it.
 - `src/Loading.js`: the portrait with an initials fallback, and the skeleton shown while the JSON loads.
-- `src/site.css`: the whole stylesheet. Colour tokens for the page, AURION POS and Kinora are at the top.
+- `src/motion.js`: motion helpers: scroll reveals, count-up numbers, word-by-word headings, pointer parallax and scroll progress.
+- `src/site.css`: layout and colour. Tokens for the page, Kinora and AURION POS are at the top.
+- `src/motion.css`: the layered hero, ticker, reveals, Kinora pain chart, AURION receipt printer, body-map scan, gallery timers and splash.
+
+Motion only runs when the visitor hasn't asked for reduced motion: `index.html` adds the `motion` class to `<html>` before React loads, and every hidden starting state depends on it. Galleries play on their own every 5.5 seconds while on screen, pause on hover or focus, and have a Pause button. Hero animations wait until the intro closes.
 
 Dark is the default theme; a visitor's choice is saved under `jaafar-theme` in localStorage and applied before React loads.
 

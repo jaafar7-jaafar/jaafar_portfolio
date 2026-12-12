@@ -10,6 +10,7 @@
       try { var saved = localStorage.getItem('jaafar-theme'); if (saved === 'light' || saved === 'dark') theme = saved; } catch (_) {}
       document.documentElement.dataset.theme = theme;
       document.documentElement.style.colorScheme = theme;
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
       document.querySelector('meta[name="theme-color"]').setAttribute('content', theme === 'dark' ? '#0a1222' : '#ffffff');
     })();
   </script>

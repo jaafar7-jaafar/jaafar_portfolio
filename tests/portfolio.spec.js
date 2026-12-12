@@ -32,7 +32,7 @@ for (const width of [320, 390, 768, 1440]) {
     expect(content.ok()).toBe(true);
     const json = await content.json();
     expect(json.projects).toHaveLength(7);
-    expect(json.products.map((product) => product.id)).toEqual(['aurion', 'kinora']);
+    expect(json.products.map((product) => product.id)).toEqual(['kinora', 'aurion']);
     await expect(page.locator('a[download]')).toHaveCount(0);
     expect(errors).toEqual([]);
     await page.getByRole('link', { name: 'Home', exact: true }).click();
@@ -124,4 +124,33 @@ test('phone navigation is a dock at the bottom of the screen', async ({ page }) 
     const box = await link.boundingBox();
     expect(box.height).toBeGreaterThanOrEqual(44);
   }
+});
+
+test('motion plays when the visitor allows it', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/');
+  await expect(page.locator('html')).toHaveClass(/motion/);
+  await skipIntro(page);
+  await expect(page.locator('.hero h1 .word > span').first()).toHaveCSS('animation-name', 'word-up');
+  const graphic = page.locator('#kinora .product-graphic');
+  await graphic.scrollIntoViewIfNeeded();
+  await expect(graphic).toHaveClass(/in/);
+  const gallery = page.locator('#kinora .gallery');
+  await gallery.scrollIntoViewIfNeeded();
+  await page.mouse.move(0, 0);
+  await expect(page.locator('#kinora').getByRole('button', { name: 'Calendar', exact: true })).toHaveAttribute('aria-pressed', 'true', { timeout: 9000 });
+  await page.locator('#kinora').getByRole('button', { name: 'Pause slideshow' }).click();
+  await expect(page.locator('#kinora').getByRole('button', { name: 'Play slideshow' })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('reduced motion shows every section in its final state', async ({ page }) => {
+  await page.goto('/');
+  await skipIntro(page);
+  await expect(page.locator('html')).not.toHaveClass(/motion/);
+  await expect(page.locator('#kinora').getByRole('button', { name: 'Play slideshow' })).toBeVisible();
+  for (const selector of ['#kinora .product-graphic', '.about-photo-wrap', '.contact h2']) {
+    expect(await page.locator(selector).evaluate((el) => getComputedStyle(el).opacity)).toBe('1');
+  }
+  await expect(page.locator('.metrics dt').first()).toContainText('2');
 });

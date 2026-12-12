@@ -3,7 +3,7 @@
     "name": "Jaafar Jaafar",
     "role": "Full Stack Engineer",
     "location": "Tripoli, Lebanon",
-    "intro": "I build software that shops, clinics and online businesses run on every day: point of sale and inventory, clinic platforms, SaaS and online stores. I own the whole product, from the first workflow to the last update.",
+    "intro": "I build software that clinics, shops and online businesses run on every day: clinic platforms, point of sale and inventory, SaaS and online stores. I own the whole product, from the first workflow to the last update.",
     "tagline": "Founder of JAF-AURION Digital Solutions.",
     "photo": "/assets/jaafar.jpeg",
     "about": [
@@ -47,7 +47,7 @@
     "specialties": "React · Next.js · TypeScript · Node.js · C# / .NET · MySQL · SQLite",
     "professionalSummary": "Full Stack Software Engineer with 3+ years of experience designing, building and shipping production web and desktop software end to end: SaaS platforms, e-commerce, a gamified learning platform, clinic management software, and point-of-sale and inventory systems. Works across React, Next.js, TypeScript, Node.js/Express, C#/.NET (WPF), MySQL and SQLite, from system architecture and database design to security, automated testing, deployment and long-term support. Founder of JAF-AURION Digital Solutions, with a commercial desktop POS licensed to 3 retail businesses and a white-label clinic platform installed per clinic. Known for test-backed delivery (3,000+ automated tests across products), correct money and stock data, and fast, mobile-first user experience.",
     "achievements": [
-      "Built and commercialized two products sold as licences: AURION POS, licensed to 3 retail businesses, and Kinora, a white-label physiotherapy clinic platform.",
+      "Built and commercialized two products sold as licences: Kinora, a white-label physiotherapy clinic platform, and AURION POS, licensed to 3 retail businesses.",
       "Verified AURION POS with 2,239 automated tests and a simulated full year of sales through the real services.",
       "Verified zero financial discrepancies across 2,800+ stock records and 3,000+ invoices in a production inventory audit.",
       "Reduced new-project development time by approximately 30% through reusable components and standardized engineering practices."
@@ -349,90 +349,6 @@
   ],
   "products": [
     {
-      "id": "aurion",
-      "title": "AURION POS",
-      "category": "Desktop point of sale, licensed to 3 retail businesses",
-      "summary": "An offline-first point of sale and inventory system for Windows shops. It sells, counts stock and closes the day in dollars and Lebanese pounds, in Arabic, with no internet needed.",
-      "description": "An offline-first Windows POS for retail shops, built on a Clean Architecture solution (Domain, Application, Infrastructure, Desktop). It grew out of a restaurant POS I delivered that runs daily in a live restaurant with two thermal printers.",
-      "facts": [
-        {
-          "value": "2,239",
-          "label": "automated tests, plus a simulated year of sales"
-        },
-        {
-          "value": "USD + LBP",
-          "label": "on every bill, payment and receipt"
-        },
-        {
-          "value": "Offline",
-          "label": "one Windows PC, no internet required"
-        },
-        {
-          "value": "Arabic",
-          "label": "right-to-left interface throughout"
-        }
-      ],
-      "highlights": [
-        "A fast, touch-friendly selling screen with barcode scanning that also works on Arabic keyboard layouts, in-store EAN-13 barcodes and label printing.",
-        "Stock movements, goods received, stock counts, stock value at cost and selling price, shifts, refunds, purchases, and PIN-protected reports.",
-        "Thermal printers, cash drawers, customer display and serial devices, each optional so the shop keeps selling if one fails.",
-        "Automated backups with guided restore, versioned migrations, and updates shipped with rollback packages."
-      ],
-      "tags": [
-        "C#",
-        ".NET 10",
-        "WPF",
-        "MVVM",
-        "SQLite",
-        "xUnit"
-      ],
-      "shotsNote": "Captured from the running app with sample products. The interface is in Arabic.",
-      "shots": [
-        {
-          "src": "/assets/work/aurion-pos.webp",
-          "w": 1600,
-          "h": 826,
-          "title": "Selling screen",
-          "caption": "A bill of 8 items. Every line and the total show dollars and pounds at the shop’s rate."
-        },
-        {
-          "src": "/assets/work/aurion-pay.webp",
-          "w": 1600,
-          "h": 826,
-          "title": "Split payment",
-          "caption": "The customer pays part in dollars and part in pounds. The dialog confirms the amount is enough."
-        },
-        {
-          "src": "/assets/work/aurion-daily.webp",
-          "w": 1600,
-          "h": 826,
-          "title": "Daily close",
-          "caption": "Net sales, profit margin and the cash expected in the drawer, behind the owner PIN."
-        },
-        {
-          "src": "/assets/work/aurion-home.webp",
-          "w": 1600,
-          "h": 826,
-          "title": "Home",
-          "caption": "Each daily task is one tap away. Owner-only areas are marked with a lock."
-        },
-        {
-          "src": "/assets/work/aurion-catalog.webp",
-          "w": 1600,
-          "h": 826,
-          "title": "Products",
-          "caption": "Categories, archiving, missing-cost warnings, in-store barcodes and label printing."
-        },
-        {
-          "src": "/assets/work/aurion-health.webp",
-          "w": 1600,
-          "h": 826,
-          "title": "System health",
-          "caption": "Database integrity, schema version, disk space and backups, checked on demand."
-        }
-      ]
-    },
-    {
       "id": "kinora",
       "title": "Kinora",
       "category": "Physiotherapy clinic platform, sold as a white-label licence",
@@ -516,6 +432,90 @@
         "text": "Anatomy adapted from BodyParts3D, © The Database Center for Life Science, CC BY 4.0",
         "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
       }
+    },
+    {
+      "id": "aurion",
+      "title": "AURION POS",
+      "category": "Desktop point of sale, licensed to 3 retail businesses",
+      "summary": "An offline-first point of sale and inventory system for Windows shops. It sells, counts stock and closes the day in dollars and Lebanese pounds, in Arabic, with no internet needed.",
+      "description": "An offline-first Windows POS for retail shops, built on a Clean Architecture solution (Domain, Application, Infrastructure, Desktop). It grew out of a restaurant POS I delivered that runs daily in a live restaurant with two thermal printers.",
+      "facts": [
+        {
+          "value": "2,239",
+          "label": "automated tests, plus a simulated year of sales"
+        },
+        {
+          "value": "USD + LBP",
+          "label": "on every bill, payment and receipt"
+        },
+        {
+          "value": "Offline",
+          "label": "one Windows PC, no internet required"
+        },
+        {
+          "value": "Arabic",
+          "label": "right-to-left interface throughout"
+        }
+      ],
+      "highlights": [
+        "A fast, touch-friendly selling screen with barcode scanning that also works on Arabic keyboard layouts, in-store EAN-13 barcodes and label printing.",
+        "Stock movements, goods received, stock counts, stock value at cost and selling price, shifts, refunds, purchases, and PIN-protected reports.",
+        "Thermal printers, cash drawers, customer display and serial devices, each optional so the shop keeps selling if one fails.",
+        "Automated backups with guided restore, versioned migrations, and updates shipped with rollback packages."
+      ],
+      "tags": [
+        "C#",
+        ".NET 10",
+        "WPF",
+        "MVVM",
+        "SQLite",
+        "xUnit"
+      ],
+      "shotsNote": "Captured from the running app with sample products. The interface is in Arabic.",
+      "shots": [
+        {
+          "src": "/assets/work/aurion-pos.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "Selling screen",
+          "caption": "A bill of 8 items. Every line and the total show dollars and pounds at the shop’s rate."
+        },
+        {
+          "src": "/assets/work/aurion-pay.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "Split payment",
+          "caption": "The customer pays part in dollars and part in pounds. The dialog confirms the amount is enough."
+        },
+        {
+          "src": "/assets/work/aurion-daily.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "Daily close",
+          "caption": "Net sales, profit margin and the cash expected in the drawer, behind the owner PIN."
+        },
+        {
+          "src": "/assets/work/aurion-home.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "Home",
+          "caption": "Each daily task is one tap away. Owner-only areas are marked with a lock."
+        },
+        {
+          "src": "/assets/work/aurion-catalog.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "Products",
+          "caption": "Categories, archiving, missing-cost warnings, in-store barcodes and label printing."
+        },
+        {
+          "src": "/assets/work/aurion-health.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "System health",
+          "caption": "Database integrity, schema version, disk space and backups, checked on demand."
+        }
+      ]
     }
   ]
 }
