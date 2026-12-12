@@ -1,0 +1,521 @@
+{
+  "profile": {
+    "name": "Jaafar Jaafar",
+    "role": "Full Stack Engineer",
+    "location": "Tripoli, Lebanon",
+    "intro": "I build software that shops, clinics and online businesses run on every day: point of sale and inventory, clinic platforms, SaaS and online stores. I own the whole product, from the first workflow to the last update.",
+    "tagline": "Founder of JAF-AURION Digital Solutions.",
+    "photo": "/assets/jaafar.jpeg",
+    "about": [
+      "I’m a full stack software engineer and the founder of JAF-AURION Digital Solutions. For 3+ years I have designed, built and shipped production software end to end: web platforms, online stores, clinic software and desktop point of sale.",
+      "I work across React, Next.js, TypeScript and Node.js on the web, and C# with .NET and WPF on the desktop, backed by MySQL and SQLite. I care most about correct money and stock data, fast screens, and tests that prove it.",
+      "My background in retail and inventory operations shapes the way I build: practical, clear, and grounded in how people actually work. I also share engineering knowledge as @jaafar.dev."
+    ],
+    "availability": "Available for full-time, contract & remote roles",
+    "languages": [
+      {
+        "name": "Arabic",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Professional working proficiency"
+      },
+      {
+        "name": "French",
+        "level": "Elementary proficiency"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "2",
+        "label": "Products sold as licences"
+      },
+      {
+        "value": "3,000+",
+        "label": "Automated tests across products"
+      },
+      {
+        "value": "20+",
+        "label": "Production projects in one year"
+      },
+      {
+        "value": "500+",
+        "label": "Active users served"
+      }
+    ],
+    "specialties": "React · Next.js · TypeScript · Node.js · C# / .NET · MySQL · SQLite",
+    "professionalSummary": "Full Stack Software Engineer with 3+ years of experience designing, building and shipping production web and desktop software end to end: SaaS platforms, e-commerce, a gamified learning platform, clinic management software, and point-of-sale and inventory systems. Works across React, Next.js, TypeScript, Node.js/Express, C#/.NET (WPF), MySQL and SQLite, from system architecture and database design to security, automated testing, deployment and long-term support. Founder of JAF-AURION Digital Solutions, with a commercial desktop POS licensed to 3 retail businesses and a white-label clinic platform installed per clinic. Known for test-backed delivery (3,000+ automated tests across products), correct money and stock data, and fast, mobile-first user experience.",
+    "achievements": [
+      "Built and commercialized two products sold as licences: AURION POS, licensed to 3 retail businesses, and Kinora, a white-label physiotherapy clinic platform.",
+      "Verified AURION POS with 2,239 automated tests and a simulated full year of sales through the real services.",
+      "Verified zero financial discrepancies across 2,800+ stock records and 3,000+ invoices in a production inventory audit.",
+      "Reduced new-project development time by approximately 30% through reusable components and standardized engineering practices."
+    ],
+    "headline": [
+      "Software for the way",
+      "businesses work."
+    ],
+    "studio": "JAF-AURION"
+  },
+  "contact": {
+    "email": "jaafarjaafar380@gmail.com",
+    "phone": "+961 76 122 418",
+    "github": "https://github.com/jaafar7-jaafar",
+    "linkedin": "https://linkedin.com/in/jaafar-jaafar-2a47a63b0",
+    "instagram": "https://www.instagram.com/jaafar.dev/",
+    "message": "Have a project in mind or a role to discuss? I’m available for full-time, contract, and remote opportunities."
+  },
+  "skills": {
+    "featured": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "C# / .NET",
+      "MySQL"
+    ],
+    "groups": [
+      {
+        "name": "Frontend",
+        "items": [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "JavaScript",
+          "Tailwind CSS v4",
+          "Framer Motion",
+          "Zustand",
+          "TanStack Query",
+          "Bootstrap",
+          "HTML5",
+          "CSS3",
+          "shadcn/ui"
+        ]
+      },
+      {
+        "name": "Backend & data",
+        "items": [
+          "Node.js",
+          "Express.js",
+          "REST APIs",
+          "MySQL",
+          "PostgreSQL",
+          "MS SQL Server",
+          "MariaDB",
+          "Prisma",
+          "Sequelize",
+          "PHP",
+          "Zod",
+          "Drizzle ORM",
+          "Better Auth",
+          "SQLite"
+        ]
+      },
+      {
+        "name": "Desktop & POS",
+        "items": [
+          "C# / .NET 10",
+          "WPF",
+          "MVVM",
+          "SQLite",
+          "xUnit",
+          "Thermal printing (ESC/POS)",
+          "Barcode scanners & labels",
+          "Cash drawers"
+        ]
+      },
+      {
+        "name": "Architecture & delivery",
+        "items": [
+          "Multi-tenant SaaS",
+          "RBAC",
+          "JWT / OAuth 2.0",
+          "Linux",
+          "Docker",
+          "GitHub Actions",
+          "CI/CD",
+          "Vercel",
+          "Railway",
+          "Agile / Scrum"
+        ]
+      },
+      {
+        "name": "Business systems",
+        "items": [
+          "E-commerce",
+          "POS & inventory",
+          "Barcode scanning",
+          "Tesseract OCR",
+          "Payment integration",
+          "Performance optimization"
+        ]
+      }
+    ]
+  },
+  "experience": [
+    {
+      "title": "Founder & Lead Full Stack Engineer",
+      "company": "JAF-AURION Digital Solutions",
+      "period": "Oct 2023 — Present",
+      "description": "Founded and lead a software company that delivers SaaS platforms, e-commerce stores, clinic software and desktop POS and inventory systems end to end. Delivered 20+ production projects in a single year for clients in retail, fitness, education, healthcare and hospitality, serving 500+ active users.",
+      "highlights": [
+        "Built and commercialized AURION POS, a Windows desktop POS licensed to 3 retail businesses, and Kinora, a white-label physiotherapy clinic platform installed per clinic.",
+        "Set the engineering standards used across all products: layered architecture, permission-based access, database transactions for every money and stock write, automated tests and release checklists.",
+        "Run production on Linux VPS, cPanel and Vercel, including migrations, backups, restore drills and updates shipped with rollback packages."
+      ]
+    },
+    {
+      "title": "Full Stack Developer & Data Entry Specialist",
+      "company": "Smart Connect Electrical SARL",
+      "period": "2023 — Present",
+      "description": "Built the company’s e-commerce platform and internal systems. Managed product catalogs, stock records, and POS operations. Load-tested the platform with 8,200+ products and verified indexed queries below 60ms.",
+      "highlights": [
+        "Built a React and Node.js storefront with product, order, coupon, and review management plus WhatsApp checkout.",
+        "Developed responsive WebP image processing, FULLTEXT search, and secure UUID-based record identifiers.",
+        "Managed product data, pricing, stock records, and cashier operations alongside software delivery."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "BSc, Computer Science & Information Technology",
+      "institution": "Lebanese International University · Tripoli Campus",
+      "period": "2022 — 2026",
+      "details": "Senior project: MEDVISION-AI. Coursework in databases, software engineering, algorithms, operating systems, machine learning, and network security."
+    }
+  ],
+  "projects": [
+    {
+      "id": "coachylb",
+      "title": "CoachyLB",
+      "category": "Fitness & diet SaaS",
+      "visualLabel": "A healthier everyday",
+      "art": "mobile",
+      "summary": "A connected coaching experience for fitness, nutrition, and everything in between.",
+      "description": "A multi-role fitness and diet platform connecting coaches with clients through personalized plans, subscriptions, and progress tracking.",
+      "tags": [
+        "React",
+        "Node.js",
+        "MySQL",
+        "Tailwind CSS",
+        "JWT",
+        "Chart.js"
+      ],
+      "url": "https://coachylb.com",
+      "highlights": [
+        "Role-based dashboards for admins, coaches, and clients, with tiered subscriptions and Whish Pay integration.",
+        "A normalized database for 500+ food items and 300+ exercises, backed by 40+ API endpoints.",
+        "CV-reported impact: 200+ active users, 60% less manual coaching work, and 40% higher client retention."
+      ],
+      "visual": "fitness",
+      "visualCaption": "PERSONALIZED COACHING"
+    },
+    {
+      "id": "samersystem",
+      "title": "SAMERSYSTEM",
+      "category": "Enterprise inventory & POS",
+      "visualLabel": "Clarity across every branch",
+      "art": "system",
+      "summary": "A complete operational system for multi-location electronics and solar retail.",
+      "description": "An enterprise inventory and POS system covering purchasing, warehouse transfers, stock tracking, sales, debts, shifts, and payroll. Delivered to a real multi-branch retail business.",
+      "tags": [
+        "React 19",
+        "Node.js",
+        "MySQL",
+        "Zustand",
+        "TanStack Query"
+      ],
+      "highlights": [
+        "41 permissions across six roles, with audit logging and verified database backups.",
+        "Concurrency-safe checkouts, barcode scanning, held sales, and cash-drawer reconciliation.",
+        "Verified zero discrepancies across 2,800+ stock-balance records and 3,000+ invoices."
+      ],
+      "visual": "inventory",
+      "visualCaption": "MULTI-BRANCH OPERATIONS"
+    },
+    {
+      "id": "sheghelak",
+      "title": "Sheghelak",
+      "category": "Developer growth platform",
+      "visualLabel": "Your next chapter starts here",
+      "art": "web",
+      "summary": "From learning the fundamentals to launching a career. One developer ecosystem.",
+      "description": "Led Sheghelak 2.0’s evolution from an education SaaS into a developer growth ecosystem with career discovery, learning paths, a projects marketplace, CV and portfolio tools, and guidance for the AI era.",
+      "tags": [
+        "Next.js",
+        "React",
+        "Prisma",
+        "Node.js",
+        "MySQL"
+      ],
+      "url": "https://sheghelak.com",
+      "highlights": [
+        "Structured learning paths, digital products, roadmap packs, and career-launch tools.",
+        "Automated email workflows, PDF generation, and an admin task review process.",
+        "Independent frontend and backend Linux deployments with Prisma migrations and Next.js rendering."
+      ],
+      "visual": "learning",
+      "visualCaption": "THE DEVELOPER JOURNEY"
+    },
+    {
+      "id": "smartconnect",
+      "title": "Smart Connect",
+      "category": "E-commerce platform",
+      "visualLabel": "Better shopping. Smarter systems.",
+      "art": "commerce",
+      "summary": "An online storefront built from the ground up for an electrical retail business.",
+      "description": "Replaced an offline retail workflow with a complete online storefront and admin panel for Smart Connect Electrical SARL, including product catalogs, orders, coupons, reviews, and WhatsApp checkout.",
+      "tags": [
+        "React",
+        "Express 5",
+        "Sequelize",
+        "MySQL"
+      ],
+      "url": "https://smartconnectandelectrical.com",
+      "highlights": [
+        "Responsive WebP image processing with Multer and Sharp, plus MySQL FULLTEXT search.",
+        "JWT authentication and UUID-based record identifiers.",
+        "Load-tested against 8,200+ products, 1,000+ orders, and 3,000+ reviews."
+      ],
+      "visual": "commerce",
+      "visualCaption": "CONNECTED COMMERCE"
+    },
+    {
+      "id": "medvision",
+      "title": "MEDVISION-AI",
+      "category": "Healthcare · Senior project",
+      "visualLabel": "Less manual work. More care.",
+      "art": "system",
+      "summary": "OCR-powered pharmacy management with role-based workflows and inventory automation.",
+      "description": "An AI-powered pharmacy management system developed as a university senior project. Integrated medicine label recognition, inventory operations, role-isolated data access, activity logs, and prescription features.",
+      "tags": [
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "Tesseract OCR"
+      ],
+      "highlights": [
+        "Role-based access for pharmacists, managers, and staff.",
+        "Tesseract OCR automates medicine label recognition and stock entry.",
+        "CV-reported impact: 90% stock-entry automation and 75% fewer inventory errors."
+      ],
+      "visual": "pharmacy",
+      "visualCaption": "OCR-POWERED INVENTORY"
+    },
+    {
+      "id": "restopos",
+      "title": "RestoPOS",
+      "category": "Restaurant operations",
+      "visualLabel": "Every order, in sync",
+      "art": "mobile",
+      "summary": "One connected workflow for waiters, kitchens, and cashiers.",
+      "description": "A web-based restaurant POS system delivered for a client, with real-time order tracking across waiter, kitchen, and cashier roles.",
+      "tags": [
+        "React",
+        "Node.js",
+        "Express",
+        "MySQL"
+      ],
+      "highlights": [
+        "Real-time order tracking and dynamic menu management.",
+        "Split billing and daily sales reporting."
+      ],
+      "visual": "restaurant",
+      "visualCaption": "ONE CONNECTED SERVICE"
+    },
+    {
+      "id": "stackforge",
+      "title": "StackForge",
+      "category": "Private SaaS · In development",
+      "visualLabel": "A stronger starting point",
+      "art": "web",
+      "summary": "An intelligent scaffolding platform for planning a project’s architecture.",
+      "description": "An actively developed private SaaS that generates architecture blueprints for real-time systems, payments, and authentication through a guided multi-step wizard.",
+      "tags": [
+        "React",
+        "Node.js",
+        "MySQL",
+        "JWT"
+      ],
+      "highlights": [
+        "A multi-step wizard with 15+ conditional logic paths.",
+        "Blueprint exports, subscription tiers, and an admin analytics panel.",
+        "Private project; no public demo is listed in the CV."
+      ],
+      "visual": "blueprint",
+      "visualCaption": "FROM IDEA TO ARCHITECTURE"
+    }
+  ],
+  "products": [
+    {
+      "id": "aurion",
+      "title": "AURION POS",
+      "category": "Desktop point of sale, licensed to 3 retail businesses",
+      "summary": "An offline-first point of sale and inventory system for Windows shops. It sells, counts stock and closes the day in dollars and Lebanese pounds, in Arabic, with no internet needed.",
+      "description": "An offline-first Windows POS for retail shops, built on a Clean Architecture solution (Domain, Application, Infrastructure, Desktop). It grew out of a restaurant POS I delivered that runs daily in a live restaurant with two thermal printers.",
+      "facts": [
+        {
+          "value": "2,239",
+          "label": "automated tests, plus a simulated year of sales"
+        },
+        {
+          "value": "USD + LBP",
+          "label": "on every bill, payment and receipt"
+        },
+        {
+          "value": "Offline",
+          "label": "one Windows PC, no internet required"
+        },
+        {
+          "value": "Arabic",
+          "label": "right-to-left interface throughout"
+        }
+      ],
+      "highlights": [
+        "A fast, touch-friendly selling screen with barcode scanning that also works on Arabic keyboard layouts, in-store EAN-13 barcodes and label printing.",
+        "Stock movements, goods received, stock counts, stock value at cost and selling price, shifts, refunds, purchases, and PIN-protected reports.",
+        "Thermal printers, cash drawers, customer display and serial devices, each optional so the shop keeps selling if one fails.",
+        "Automated backups with guided restore, versioned migrations, and updates shipped with rollback packages."
+      ],
+      "tags": [
+        "C#",
+        ".NET 10",
+        "WPF",
+        "MVVM",
+        "SQLite",
+        "xUnit"
+      ],
+      "shotsNote": "Captured from the running app with sample products. The interface is in Arabic.",
+      "shots": [
+        {
+          "src": "/assets/work/aurion-pos.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "Selling screen",
+          "caption": "A bill of 8 items. Every line and the total show dollars and pounds at the shop’s rate."
+        },
+        {
+          "src": "/assets/work/aurion-pay.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "Split payment",
+          "caption": "The customer pays part in dollars and part in pounds. The dialog confirms the amount is enough."
+        },
+        {
+          "src": "/assets/work/aurion-daily.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "Daily close",
+          "caption": "Net sales, profit margin and the cash expected in the drawer, behind the owner PIN."
+        },
+        {
+          "src": "/assets/work/aurion-home.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "Home",
+          "caption": "Each daily task is one tap away. Owner-only areas are marked with a lock."
+        },
+        {
+          "src": "/assets/work/aurion-catalog.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "Products",
+          "caption": "Categories, archiving, missing-cost warnings, in-store barcodes and label printing."
+        },
+        {
+          "src": "/assets/work/aurion-health.webp",
+          "w": 1600,
+          "h": 826,
+          "title": "System health",
+          "caption": "Database integrity, schema version, disk space and backups, checked on demand."
+        }
+      ]
+    },
+    {
+      "id": "kinora",
+      "title": "Kinora",
+      "category": "Physiotherapy clinic platform, sold as a white-label licence",
+      "summary": "A clinic platform sold as a self-hosted licence per therapist. Clients book real free slots; the therapist runs the calendar, writes notes on a real anatomy map, and prints progress reports.",
+      "description": "A premium, mobile-first clinic platform with a first-run setup wizard that installs on low-cost cPanel hosting from one package: environment checks, database migrations, admin account, branding, working hours, services, currency and timezone.",
+      "facts": [
+        {
+          "value": "113",
+          "label": "tappable body regions, front and back"
+        },
+        {
+          "value": "4 taps",
+          "label": "or fewer for a client to book"
+        },
+        {
+          "value": "5",
+          "label": "calendar views with drag and drop"
+        },
+        {
+          "value": "50,000",
+          "label": "clients the data model is designed for"
+        }
+      ],
+      "highlights": [
+        "A booking engine that offers only real free slots, computed from working hours, breaks, time off, buffers and the cancellation window, with database locking against double booking.",
+        "An admin calendar with day, 3-day, week, month and agenda views, a pending-request inbox, email reminders and one-tap WhatsApp templates.",
+        "Anatomy-first clinical notes: pain and techniques per region, SOAP notes with autosave, progress charts, treatment heat maps and PDF export.",
+        "Role checks in every page, query and server action, enforced by automated tests; rate-limited sign-in with email codes and Google; an audit log."
+      ],
+      "tags": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Drizzle",
+        "MySQL 8",
+        "Better Auth",
+        "Playwright"
+      ],
+      "shotsNote": "Captured during automated browser test runs, so client names are test data.",
+      "shots": [
+        {
+          "src": "/assets/work/kinora-notes.webp",
+          "w": 1440,
+          "h": 860,
+          "title": "Session notes",
+          "caption": "Pain score, SOAP notes and treated areas, marked on the anatomy map. Saves as you go."
+        },
+        {
+          "src": "/assets/work/kinora-calendar.webp",
+          "w": 1440,
+          "h": 860,
+          "title": "Calendar",
+          "caption": "Week view with working hours, breaks, a live time line and the request inbox."
+        },
+        {
+          "src": "/assets/work/kinora-report.webp",
+          "w": 896,
+          "h": 990,
+          "title": "Client report",
+          "caption": "Treated areas, pain per session and range of motion over time, ready to print or save as PDF."
+        },
+        {
+          "src": "/assets/work/kinora-bodymap.webp",
+          "w": 600,
+          "h": 1131,
+          "title": "Client body map",
+          "caption": "Clients see what was treated, coloured by their latest pain score.",
+          "phone": true
+        },
+        {
+          "src": "/assets/work/kinora-zoom.webp",
+          "w": 600,
+          "h": 815,
+          "title": "Zoom to a muscle",
+          "caption": "Pinch in and tap a single muscle, such as the left external oblique.",
+          "phone": true
+        }
+      ],
+      "credit": {
+        "text": "Anatomy adapted from BodyParts3D, © The Database Center for Life Science, CC BY 4.0",
+        "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+      }
+    }
+  ]
+}

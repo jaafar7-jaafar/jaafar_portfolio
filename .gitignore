@@ -1,0 +1,8 @@
+node_modules/
+build/
+playwright-report/
+test-results/
+.env.local
+.env.*.local
+.netlify/
+jaafar-dev-netlify.zip
